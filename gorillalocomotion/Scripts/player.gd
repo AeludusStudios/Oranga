@@ -64,20 +64,55 @@ func _process(delta:float) -> void:
 	
 	store_velocities(delta)
 
-func move_followers(include_velocity:bool, delta:float) -> void:
-	delta = clampf(delta, 0.0005, 1)
-	# stick force helps player stick to the ground while on the floor so movement doesn't feel odd
 
-	var additional_force = Vector3.DOWN * 2 * 9.8 * delta * delta if include_velocity else Vector3.ZERO
-	
-	left_hand_follower.velocity = (left_hand.global_position - left_hand_follower.global_position) + additional_force
-	right_hand_follower.velocity = (right_hand.global_position - right_hand_follower.global_position) + additional_force
-	
-	var left_hand_collision = left_hand_follower.move_and_collide(left_hand_follower.velocity, false, 0.0000001, true)
-	var right_hand_collision = right_hand_follower.move_and_collide(right_hand_follower.velocity, false, 0.0000001, true)
-	
-	is_left_hand_colliding = left_hand_collision != null
-	is_right_hand_colliding = right_hand_collision != null
+func move_followers(include_velocity: bool, delta: float) -> void:
+	delta = clampf(delta, 0.0005, 1.0)
+
+	var additional_force = Vector3.DOWN * 2.0 * 9.8 * delta * delta if include_velocity else Vector3.ZERO
+
+	# Calculate movement toward tracked hands.
+	var left_motion = left_hand.global_position - left_hand_follower.global_position
+	var right_motion = right_hand.global_position - right_hand_follower.global_position
+
+	left_hand_follower.velocity = left_motion + additional_force
+	right_hand_follower.velocity = right_motion + additional_force
+
+	# Move followers with collision detection.
+	var left_collision = left_hand_follower.move_and_collide(
+		left_hand_follower.velocity,
+		false,
+		0.001,
+		true
+	)
+
+	var right_collision = right_hand_follower.move_and_collide(
+		right_hand_follower.velocity,
+		false,
+		0.001,
+		true
+	)
+
+	# Update collision states.
+	is_left_hand_colliding = left_collision != null
+	is_right_hand_colliding = right_collision != null
+
+	# Clear collision state if the hand has moved away from the wall.
+	if not is_left_hand_colliding:
+		var left_distance = left_hand.global_position.distance_to(
+			left_hand_follower.global_position
+		)
+
+		if left_distance < 0.02:
+			is_left_hand_colliding = false
+
+	if not is_right_hand_colliding:
+		var right_distance = right_hand.global_position.distance_to(
+			right_hand_follower.global_position
+		)
+
+		if right_distance < 0.02:
+			is_right_hand_colliding = false
+
 
 func init() -> void:
 	for i in range(velocity_history_size):
