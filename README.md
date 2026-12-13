@@ -5,3 +5,6 @@ would stick to walls in the old version. Everything is now fixed.
 
 # Installation
 Click the green code button at the top and download it as a Zip. Drag it into Godot as a new project.
+
+# Instructions
+You can delete the old jolt physics addon because it is now simply built into Godot.
