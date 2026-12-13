@@ -1,16 +1,7 @@
-# Gorilla Locomotion Godot
-this is a port of the [gorilla locomotion](https://github.com/Another-Axiom/GorillaLocomotion) which is the locomotion used in gorilla tag ported to godot.
-the implementation is using characterbodys
+# Gorilla Locomotion Godot Port
+This is an updated version of Kinexdev's Gorilla locomotion Port. This works in Godot 4.8!
+With the old script, it still used jolt physics as an addon. There was a previous bug where you
+would stick to walls in the old version. Everything is now fixed.
 
-![Gif](https://github.com/user-attachments/assets/c87973fc-c127-459a-928e-9acd90442ad0)
-
-# Physics Engine
-this locomotion does require jolt physics.
-
-# Notes
-you can download the locomotion it by downloading the godot project under this repository
-
-everything is nicely put together, you can get the player using the player_container scene
-
-# Disclaimer
-i am not affiliated with Another Axiom, creators of GorillaLocomotion.
+# Installation
+Click the green code button at the top and download it as a Zip. Drag it into Godot as a new project.
