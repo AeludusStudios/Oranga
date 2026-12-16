@@ -1,2 +1,9 @@
-Marker3D
+ReflectionProbe
+LightmapGI
+MeshInstance3D
+OmniLight3D
+VoxelGI
+WorldEnvironment
+DirectionalLight3D
 FABRIK3D
+Marker3D

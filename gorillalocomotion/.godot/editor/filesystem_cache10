@@ -1,14 +1,18 @@
 6d3b77f294a95ad2bb592a87da89201d
-::res://::1797388097
+::res://::1797393048
+export_presets.cfg::TextFile::-1::1797388864::0::1::::<><><>0<>0<><>::
 openxr_action_map.tres::OpenXRActionMap::3632780272700734606::1797386358::0::1::::<><><>0<>0<><>::
-::res://Models/::1797388353
-oranga.blend::PackedScene::2455133871365717327::1797388353::1797388358::1::::<><><>0<>0<>9e59148987ce24ae994d794368eda59e<>res://.godot/imported/oranga.blend-8b8ec5ce460724178df4e4ca07c4e7e1.scn::
-oranga.glb::PackedScene::6123528572003353183::1797387773::1797388094::1::::<><><>0<>0<>d41c7fdfed6d19dbbdffc1d01021905b<>res://.godot/imported/oranga.glb-0255930dcf38362576f821d8484cd1fb.scn::uid://mb2n3mqm4qdg::::res://Textures/Fur.tres<>uid://miinmygbf7sq::::res://Textures/Face.tres
+::res://Models/::1797391528
+oranga.blend::PackedScene::2455133871365717327::1797391487::1797391527::1::::<><><>0<>0<>9e59148987ce24ae994d794368eda59e<>res://.godot/imported/oranga.blend-8b8ec5ce460724178df4e4ca07c4e7e1.scn::
+oranga.glb::PackedScene::6123528572003353183::1797391507::1797391528::1::::<><><>0<>0<>d41c7fdfed6d19dbbdffc1d01021905b<>res://.godot/imported/oranga.glb-0255930dcf38362576f821d8484cd1fb.scn::uid://mb2n3mqm4qdg::::res://Textures/Fur.tres<>uid://miinmygbf7sq::::res://Textures/Face.tres
 oranga_8d738a5350d4a8cdec1b18a37f50c337.png::CompressedTexture2D::2788811510682274458::1797388094::1797388095::1::::<><><>0<>0<>d0c69094291d02936398036a04a20b84<>res://.godot/imported/oranga_8d738a5350d4a8cdec1b18a37f50c337.png-ed9ab06b08825a5781a41a90b981b34c.s3tc.ctex::
 oranga_face (shhh).png::CompressedTexture2D::2637699716206501884::1797388094::1797388095::1::::<><><>0<>0<>d4b3fc5ae008a428f83a54a962bf752d<>res://.godot/imported/oranga_face (shhh).png-dbd3d1a0b54c359ffc11a10bb343ce86.s3tc.ctex::
-::res://Scenes/::1797388226
-main.tscn::PackedScene::715423014378526350::1797388106::0::1::::<><><>0<>0<><>::uid://c6rlyct2rum44::::res://Scripts/xr.gd<>uid://bal061vollvv0::::res://Textures/Floor.tres<>uid://bjbudmf23v5cj::::res://Textures/Props.tres<>uid://bkht4dgldahe::::res://Scenes/player_container.tscn
-player_container.tscn::PackedScene::91293098311186234::1797388226::0::1::::<><><>0<>0<><>::uid://ctj2qlc7dkdcw::::res://Scripts/player.gd<>uid://mb2n3mqm4qdg::::res://Textures/Fur.tres<>uid://miinmygbf7sq::::res://Textures/Face.tres
+::res://Scenes/::1797395994
+player_container.tscn::PackedScene::91293098311186234::1797393490::0::1::::<><><>0<>0<><>::uid://ctj2qlc7dkdcw::::res://Scripts/player.gd<>uid://mb2n3mqm4qdg::::res://Textures/Fur.tres<>uid://miinmygbf7sq::::res://Textures/Face.tres
+lobby.tscn::PackedScene::7340045129997372380::1797395959::0::1::::<><><>0<>0<><>::uid://dektumwkfa6kt::::res://Scenes/lobby.lmbake<>uid://bkht4dgldahe::::res://Scenes/player_container.tscn
+lobby.exr::CompressedTexture2DArray::7992056281690446937::1797396015::1797396015::1::::<><><>0<>0<>dc1226589d497c35dbe38ccd43d8f291<>res://.godot/imported/lobby.exr-33a17f19e2587c4a057916451f167065.bptc.ctexarray::
+lobby.lmbake::LightmapGIData::7461851206639662195::1797395994::0::1::::<><><>0<>0<><>::uid://dl4n88gx12w6l::::res://Scenes/lobby.exr
+testing.tscn::PackedScene::715423014378526350::1797393097::0::1::::<><><>0<>0<><>::uid://c6rlyct2rum44::::res://Scripts/xr.gd<>uid://bal061vollvv0::::res://Textures/Floor.tres<>uid://bjbudmf23v5cj::::res://Textures/Props.tres<>uid://bkht4dgldahe::::res://Scenes/player_container.tscn
 ::res://Scripts/::1797386163
 player.gd::GDScript::6126677310107327846::1797385640::0::1::::<>Node<><>0<>0<><>::
 xr.gd::GDScript::6984500823606630135::1797385640::0::1::::<>Node3D<><>0<>0<><>::

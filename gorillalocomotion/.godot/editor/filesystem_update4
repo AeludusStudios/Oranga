@@ -1,3 +1,10 @@
 res://Scenes/player_container.tscn
 res://openxr_action_map.tres
 res://Scenes/main.tscn
+res://Scenes/main.VoxelGI_data.res
+res://Scenes/testing.tscn
+res://Scenes/lobby.tscn
+res://Scenes/lobby.exr
+res://Scenes/lobby.lmbake
+res://Textures/Fur.tres
+res://Textures/Face.tres
