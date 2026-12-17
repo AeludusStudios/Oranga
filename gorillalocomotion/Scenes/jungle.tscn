@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://dyvgwc801h1i1"]
+
+[ext_resource type="Script" uid="uid://thf11ljosiks" path="res://addons/cosmo_tree_gen/core/cosmo_tree_gen.gd" id="1_h2wwf"]
+[ext_resource type="Resource" uid="uid://ce3664mkvtewp" path="res://Params/vine_tree.tres" id="2_he7oa"]
+[ext_resource type="Script" uid="uid://ceh6ii6tlpph4" path="res://addons/cosmo_tree_gen/resources/branch_level.gd" id="3_d7e3u"]
+[ext_resource type="Resource" uid="uid://cpbjbsieky0sh" path="res://Params/vine_leaves.tres" id="3_he7oa"]
+[ext_resource type="PackedScene" uid="uid://bkht4dgldahe" path="res://Scenes/player_container.tscn" id="4_h4g2t"]
+[ext_resource type="Resource" uid="uid://mkbpujrmrpdc" path="res://Params/branches.tres" id="4_tf6aw"]
+[ext_resource type="Material" uid="uid://bpfyxlq0q1r7g" path="res://Material/bark.tres" id="6_cbkqq"]
+[ext_resource type="Resource" uid="uid://mbjb2gmbbxtb" path="res://Params/blank_tree.tres" id="6_lkm5k"]
+[ext_resource type="Resource" uid="uid://bvbycmgrog060" path="res://Params/blank_leaves.tres" id="6_tf6aw"]
+[ext_resource type="Material" uid="uid://8iy20dlhpqwf" path="res://Material/leaves.tres" id="7_3yqpr"]
+[ext_resource type="PackedScene" uid="uid://verdaw50uc5" path="res://Models/jungle.glb" id="11_3yqpr"]
+
+[node name="Jungle" type="Node3D" unique_id=1608140616]
+
+[node name="CosmoTreeGen" type="Node3D" parent="." unique_id=1835950150]
+transform = Transform3D(2.7236102, 0, 0, 0, 0.6925545, 0, 0, 0, 1.9752903, 0, 0, 0)
+script = ExtResource("1_h2wwf")
+trunk_params = ExtResource("2_he7oa")
+branch_levels = Array[ExtResource("3_d7e3u")]([ExtResource("4_tf6aw")])
+foliage_params = ExtResource("3_he7oa")
+collision_type = 2
+collision_level = 1
+trunk_material = ExtResource("6_cbkqq")
+foliage_material = ExtResource("7_3yqpr")
+metadata/_custom_type_script = "uid://thf11ljosiks"
+
+[node name="CosmoTreeGen2" type="Node3D" parent="." unique_id=332234908]
+transform = Transform3D(2.7236102, 0, 0, 0, 0.6925545, 0, 0, 0, 1.9752903, 16.62909, 0, 0)
+script = ExtResource("1_h2wwf")
+trunk_params = ExtResource("6_lkm5k")
+branch_levels = Array[ExtResource("3_d7e3u")]([ExtResource("4_tf6aw")])
+foliage_params = ExtResource("6_tf6aw")
+collision_type = 2
+collision_level = 1
+trunk_material = ExtResource("6_cbkqq")
+foliage_material = ExtResource("7_3yqpr")
+metadata/_custom_type_script = "uid://thf11ljosiks"
+
+[node name="PlayerContainer" parent="." unique_id=1215059045 instance=ExtResource("4_h4g2t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8816522, 0.72892284, 0)
+
+[node name="jungle" parent="." unique_id=1951708605 instance=ExtResource("11_3yqpr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.778039, 0, 4.2148304)

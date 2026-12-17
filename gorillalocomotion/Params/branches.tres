@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CosmoBranchLevel" format=3 uid="uid://mkbpujrmrpdc"]
+
+[ext_resource type="Script" uid="uid://ceh6ii6tlpph4" path="res://addons/cosmo_tree_gen/resources/branch_level.gd" id="1_py6ln"]
+
+[resource]
+script = ExtResource("1_py6ln")
+count = 4
+start = 0.23
+end = 0.685
+angle = 38.5
+length = 0.272
+radius = 0.8
+gnarl = 0.48
+up_force = 0.7400000000000002
+metadata/_custom_type_script = "uid://ceh6ii6tlpph4"

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CosmoTrunkParams" format=3 uid="uid://ce3664mkvtewp"]
+
+[ext_resource type="Script" uid="uid://c0ggn4wsaa746" path="res://addons/cosmo_tree_gen/resources/trunk_params.gd" id="1_jqdph"]
+
+[resource]
+script = ExtResource("1_jqdph")
+height = 25.0
+radius_bottom = 0.23
+radius_top = 0.08
+lean = 0.05
+wobble = 0.59
+flare = 2.95
+flare_height = 0.29000000000000004
+flare_lobes = 0.0
+metadata/_custom_type_script = "uid://c0ggn4wsaa746"

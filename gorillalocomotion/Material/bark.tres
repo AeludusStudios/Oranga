@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bpfyxlq0q1r7g"]
+
+[ext_resource type="Texture2D" uid="uid://jx1wl2xccof1" path="res://Textures/tree_bark_03_diff_1k.png" id="1_wfnus"]
+[ext_resource type="Texture2D" uid="uid://b17ww8bqgvauq" path="res://Textures/tree_bark_03_ao_1k.png" id="2_wfnus"]
+[ext_resource type="Texture2D" uid="uid://dfa8aaw0kdiff" path="res://Textures/tree_bark_03_nor_gl_1k.png" id="4_spxoq"]
+[ext_resource type="Texture2D" uid="uid://ce6jrmxfidokm" path="res://Textures/tree_bark_03_rough_1k.png" id="5_m27ml"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_2fv3n"]
+load_path = "res://.godot/imported/brown_mud_leaves_01_disp_1k.png-541c27f33f6e01bd53201e1fc3839b08.s3tc.ctex"
+
+[resource]
+albedo_texture = ExtResource("1_wfnus")
+roughness_texture = ExtResource("5_m27ml")
+normal_enabled = true
+normal_texture = ExtResource("4_spxoq")
+ao_enabled = true
+ao_texture = ExtResource("2_wfnus")
+heightmap_texture = SubResource("CompressedTexture2D_2fv3n")

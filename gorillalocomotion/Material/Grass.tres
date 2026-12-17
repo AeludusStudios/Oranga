@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cby5ixhm55rie"]
+
+[ext_resource type="Texture2D" uid="uid://dq314p83fyqmp" path="res://Textures/brown_mud_leaves_01_diff_1k.png" id="1_ydlx5"]
+
+[resource]
+resource_name = "Grass"
+cull_mode = 2
+albedo_texture = ExtResource("1_ydlx5")
+roughness = 0.5

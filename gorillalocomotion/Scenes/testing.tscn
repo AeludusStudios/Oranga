@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://kgs6a41jieqo"]
 
 [ext_resource type="Script" uid="uid://c6rlyct2rum44" path="res://Scripts/xr.gd" id="1_4ppfb"]
-[ext_resource type="Material" uid="uid://bal061vollvv0" path="res://Textures/Floor.tres" id="2_8si1v"]
-[ext_resource type="Material" uid="uid://bjbudmf23v5cj" path="res://Textures/Props.tres" id="3_vdlfs"]
+[ext_resource type="Material" uid="uid://bal061vollvv0" path="res://Material/Floor.tres" id="2_8si1v"]
+[ext_resource type="Material" uid="uid://bjbudmf23v5cj" path="res://Material/Props.tres" id="3_vdlfs"]
 [ext_resource type="PackedScene" uid="uid://bkht4dgldahe" path="res://Scenes/player_container.tscn" id="4_irbir"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_y5wf3"]
@@ -82,7 +82,6 @@ environment = SubResource("Environment_jjvhh")
 
 [node name="player_container" parent="." unique_id=662358654 instance=ExtResource("4_irbir")]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 1.6530669, -12.6829)
-jump_multiplier = 1.25
 
 [node name="Obj4" type="StaticBody3D" parent="." unique_id=1289841128]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.99439, -4.93515, 7.32608)

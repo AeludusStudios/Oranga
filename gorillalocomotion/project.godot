@@ -14,15 +14,24 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 [application]
 
-config/name="GorillaLocomotion"
+config/name="Oranga"
 config/version="0.1.0"
 run/main_scene="res://Scenes/testing.tscn"
 config/features=PackedStringArray("4.8", "Forward Plus")
-config/icon="res://Textures/icon.svg"
+config/icon="res://Material/icon.svg"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/cosmo_tree_gen/plugin.cfg")
 
 [physics]
 
 3d/physics_engine="JoltPhysics3D"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+shading/overrides/force_vertex_shading=true
 
 [xr]
 

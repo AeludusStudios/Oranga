@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CosmoFoliageParams" format=3 uid="uid://cpbjbsieky0sh"]
+
+[ext_resource type="Script" uid="uid://1tt4by0vsl04" path="res://addons/cosmo_tree_gen/resources/foliage_params.gd" id="1_cynny"]
+
+[resource]
+script = ExtResource("1_cynny")
+icosphere_length_influence = 0.379
+icosphere_radius = 1.5
+icosphere_amplitude = 0.6
+icosphere_frequency = 2.2
+metadata/_custom_type_script = "uid://1tt4by0vsl04"
